@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I am a Backend Software Engineer with over 5 years of experience, focused on architecture, scalability, and data-driven systems. Feel free to contact me!
+
 <!--
 **JuscelinoJunior/JuscelinoJunior** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
